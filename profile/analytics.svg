@@ -48,7 +48,7 @@
           font-size="38"
           font-weight="bold"
           font-family="Arial, sans-serif">
-        770
+        782
     </text>
 
     <text x="45"
@@ -94,7 +94,7 @@
         MOST USED LANGUAGES
     </text>
 
-    <rect x="470.00" y="105" width="170.75" height="18" fill="#E34F26" /><rect x="640.75" y="105" width="120.34" height="18" fill="#F7DF1E" /><rect x="761.09" y="105" width="48.91" height="18" fill="#1572B6" />
+    <rect x="470.00" y="105" width="170.57" height="18" fill="#E34F26" /><rect x="640.57" y="105" width="120.56" height="18" fill="#F7DF1E" /><rect x="761.13" y="105" width="48.87" height="18" fill="#1572B6" />
 
     
             <circle cx="480" cy="155" r="5" fill="#E34F26" />
@@ -113,7 +113,7 @@
                   font-size="14"
                   text-anchor="end"
                   font-family="Arial, sans-serif">
-                50.22%
+                50.17%
             </text>
             
             <circle cx="480" cy="182" r="5" fill="#F7DF1E" />
@@ -132,7 +132,7 @@
                   font-size="14"
                   text-anchor="end"
                   font-family="Arial, sans-serif">
-                35.39%
+                35.46%
             </text>
             
             <circle cx="480" cy="209" r="5" fill="#1572B6" />
@@ -151,7 +151,7 @@
                   font-size="14"
                   text-anchor="end"
                   font-family="Arial, sans-serif">
-                14.39%
+                14.37%
             </text>
             
 
