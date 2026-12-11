@@ -94,7 +94,7 @@
         MOST USED LANGUAGES
     </text>
 
-    <rect x="470.00" y="105" width="170.29" height="18" fill="#E34F26" /><rect x="640.29" y="105" width="120.93" height="18" fill="#F7DF1E" /><rect x="761.22" y="105" width="48.78" height="18" fill="#1572B6" />
+    <rect x="470.00" y="105" width="170.27" height="18" fill="#E34F26" /><rect x="640.27" y="105" width="120.96" height="18" fill="#F7DF1E" /><rect x="761.22" y="105" width="48.78" height="18" fill="#1572B6" />
 
     
             <circle cx="480" cy="155" r="5" fill="#E34F26" />
@@ -113,7 +113,7 @@
                   font-size="14"
                   text-anchor="end"
                   font-family="Arial, sans-serif">
-                50.09%
+                50.08%
             </text>
             
             <circle cx="480" cy="182" r="5" fill="#F7DF1E" />
@@ -132,7 +132,7 @@
                   font-size="14"
                   text-anchor="end"
                   font-family="Arial, sans-serif">
-                35.57%
+                35.58%
             </text>
             
             <circle cx="480" cy="209" r="5" fill="#1572B6" />
