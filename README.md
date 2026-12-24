@@ -243,7 +243,7 @@ Interactive web applications featuring responsive media grids, custom audio cont
 
 <div align="center">
 
-<img src="https://github-profile-trophy-b9nfxmcdt-asim-maliks-projects-90b3cddd.vercel.app/?username=asimmudassar541-ship-it&theme=darkhub&no-frame=true&no-bg=true&margin-w=4" alt="Asim Mudasar GitHub Trophies" width="95%" />
+<img src="https://github-profile-trophy-delta-lac.vercel.app/?username=asimmudassar541-ship-it&theme=darkhub&no-frame=true&no-bg=true&margin-w=4" alt="Asim Mudasar GitHub Trophies" width="95%" />
 
 </div>
 
