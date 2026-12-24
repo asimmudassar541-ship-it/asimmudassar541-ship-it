@@ -239,7 +239,7 @@ Interactive web applications featuring responsive media grids, custom audio cont
 
 ---
 
-## 🏆 GITHUB TROPHIES
+##  GITHUB TROPHIES
 
 <div align="center">
 
