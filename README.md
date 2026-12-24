@@ -239,11 +239,11 @@ Interactive web applications featuring responsive media grids, custom audio cont
 
 ---
 
-##  GITHUB TROPHIES
+## 🏆 GITHUB TROPHIES
 
 <div align="center">
 
-<img src="./.github/assets/trophy.svg" alt="GitHub Trophies" width="95%" />
+<img src="https://github-profile-trophy-b9nfxmcdt-asim-maliks-projects-90b3cddd.vercel.app/?username=asimmudassar541-ship-it&theme=darkhub&no-frame=true&no-bg=true&margin-w=4" alt="Asim Mudasar GitHub Trophies" width="95%" />
 
 </div>
 
