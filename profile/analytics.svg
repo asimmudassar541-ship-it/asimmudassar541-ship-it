@@ -48,7 +48,7 @@
           font-size="38"
           font-weight="bold"
           font-family="Arial, sans-serif">
-        897
+        904
     </text>
 
     <text x="45"
@@ -94,7 +94,7 @@
         MOST USED LANGUAGES
     </text>
 
-    <rect x="470.00" y="105" width="169.59" height="18" fill="#E34F26" /><rect x="639.59" y="105" width="121.83" height="18" fill="#F7DF1E" /><rect x="761.42" y="105" width="48.58" height="18" fill="#1572B6" />
+    <rect x="470.00" y="105" width="169.23" height="18" fill="#E34F26" /><rect x="639.23" y="105" width="121.58" height="18" fill="#F7DF1E" /><rect x="760.81" y="105" width="48.48" height="18" fill="#1572B6" /><rect x="809.29" y="105" width="0.71" height="18" fill="#3776AB" />
 
     
             <circle cx="480" cy="155" r="5" fill="#E34F26" />
@@ -113,7 +113,7 @@
                   font-size="14"
                   text-anchor="end"
                   font-family="Arial, sans-serif">
-                49.88%
+                49.77%
             </text>
             
             <circle cx="480" cy="182" r="5" fill="#F7DF1E" />
@@ -132,7 +132,7 @@
                   font-size="14"
                   text-anchor="end"
                   font-family="Arial, sans-serif">
-                35.83%
+                35.76%
             </text>
             
             <circle cx="480" cy="209" r="5" fill="#1572B6" />
@@ -151,7 +151,26 @@
                   font-size="14"
                   text-anchor="end"
                   font-family="Arial, sans-serif">
-                14.29%
+                14.26%
+            </text>
+            
+            <circle cx="480" cy="236" r="5" fill="#3776AB" />
+
+            <text x="495"
+                  y="241"
+                  fill="#C9D1D9"
+                  font-size="14"
+                  font-family="Arial, sans-serif">
+                Python
+            </text>
+
+            <text x="820"
+                  y="241"
+                  fill="#C9D1D9"
+                  font-size="14"
+                  text-anchor="end"
+                  font-family="Arial, sans-serif">
+                0.21%
             </text>
             
 
