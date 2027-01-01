@@ -6,32 +6,37 @@
 
 <br/>
 
-
-
 <div align="center">
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=21&pause=900&color=00E5FF&center=true&vCenter=true&width=750&lines=Software%2C+DevOps+%26+Cloud+Engineer;Full+Stack+MERN+Developer;AWS+Cloud+%7C+Docker+%7C+CI%2FCD;React.js+%7C+Node.js+%7C+Express.js;MongoDB+%7C+MySQL+%7C+REST+APIs;Building+Scalable+Cloud+Applications" alt="Typing SVG" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=21&pause=900&color=00E5FF&center=true&vCenter=true&width=750&lines=Microsoft+Learn+Student+Ambassador;DevOps+Engineer;Cloud+Engineer;Full+Stack+MERN+Developer;React.js+%7C+Node.js+%7C+Express.js;MongoDB+%7C+MySQL+%7C+REST+APIs;Building+Scalable+Cloud+Applications" alt="Typing SVG" />
 
 <br/>
 
-<img src="https://img.shields.io/badge/Focus-Full%20Stack%20%26%20DevOps-00E5FF?style=for-the-badge&labelColor=0D1117" />
-<img src="https://img.shields.io/badge/Cloud-AWS%20%26%20Docker-7C3AED?style=for-the-badge&labelColor=0D1117" />
-<img src="https://img.shields.io/badge/Status-Building%20%26%20Automating-22C55E?style=for-the-badge&labelColor=0D1117" />
+<img src="https://img.shields.io/badge/FOCUS-DevOps%20%26%20Cloud%20Engineering-00E5FF?style=for-the-badge&labelColor=0D9488&labelColor=0F766E" />
+<img src="https://img.shields.io/badge/CLOUD-AWS%20%7C%20Google%20Cloud%20%7C%20Azure-7C3AED?style=for-the-badge&labelColor=4C1D95" />
+<img src="https://img.shields.io/badge/STATUS-IMLC%20Pre--Finalist%20%7C%20Cloud%20Labs-22C55E?style=for-the-badge&labelColor=14532D" />
 
 <br/><br/>
 
-<a href="https://github.com/asimmudassar541-ship-it">
-<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
+<img src="https://img.shields.io/badge/Asim%20Mudasar-111827?style=for-the-badge&logo=dev.to&logoColor=F59E0B&color=F59E0B&labelColor=111827" />
+
+<br/><br/>
+
+<a href="https://github.com/asimmudassar541-ship-it" target="_blank" rel="noopener noreferrer">
+<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
 </a>
 
-<a href="https://linkedin.com/in/asim-mudassar-72a62a384">
-<img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
+<a href="https://www.linkedin.com/in/asim-mudasar-72a62a384/" target="_blank" rel="noopener noreferrer">
+<img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+</a>
+
+<a href="https://asim-portfolio-green.vercel.app/" target="_blank" rel="noopener noreferrer">
+<img src="https://img.shields.io/badge/Portfolio-00B4D8?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" />
 </a>
 
 </div>
 
 ---
-
 
 ##  SYSTEM.INFO
 
@@ -49,39 +54,47 @@
 │   IDENTITY                                                   │
 │   ├── NAME       : Asim Mudasar                              │
 │   ├── ROLE       : Software, DevOps & Cloud Engineer         │
-│   ├── SPECIALTY  : MERN Stack | AWS Cloud | DevOps           │
-│   └── LOCATION   : Pakistan                                  │
+│   ├── SPECIALTY  : MERN | GCP, AWS & Azure | DevOps          │
+│   ├── PROGRAM    : BS Computer Science                       │
+│   ├── AMBASSADOR : Microsoft Learn Student Ambassador        │
+│   └── LOCATION   : Muridke, Pakistan                         │
 │                                                              │
-│   FRONTEND                                                   │
-│   ├── React.js / Next.js                                     │
-│   ├── TypeScript / JavaScript                                │
-│   ├── HTML5 / CSS3                                           │
-│   └── Tailwind CSS / Bootstrap                               │
+│   FRONTEND & MOBILE                                          │
+│   ├── React.js / Next.js / TypeScript (ES6+)                 │
+│   ├── React Native (Expo) / AsyncStorage                     │
+│   ├── HTML5 / CSS3 / Framer Motion / Recharts                │
+│   └── Tailwind CSS / Bootstrap / Axios                       │
 │                                                              │
-│   BACKEND                                                    │
-│   ├── Node.js / Express.js                                   │
-│   ├── REST APIs / Microservices                              │
-│   └── JWT Authentication / Security                          │
+│   BACKEND & APIs                                             │
+│   ├── Node.js / Express.js / RESTful APIs                    │
+│   ├── C# (.NET) / Microservices Architecture                 │
+│   └── JWT Auth / bcryptjs / Nodemailer / CORS                │
 │                                                              │
-│   DATABASE                                                   │
+│   DATABASES                                                  │
 │   ├── MongoDB (NoSQL)                                        │
-│   └── MySQL (Relational)                                     │
+│   ├── MySQL (Relational)                                     │
+│   └── Firebase                                               │
 │                                                              │
-│   DEVOPS & CLOUD                                             │
-│   ├── AWS Cloud Architecture                                 │
-│   ├── Docker Containerization                                │
-│   ├── CI/CD Pipelines & GitHub Actions                       │
-│   └── Kubernetes & Terraform (IaC)                           │
+│   CLOUD & DEVOPS                                             │
+│   ├── GCP: Compute Engine, VPC, GKE, Cloud Build, Load Bal.  │
+│   ├── AWS: EC2, Application Load Balancer (ALB)              │
+│   ├── Azure: Management Tasks & Applied Skills               │
+│   ├── Docker / Terraform (IaC) / Artifact Registry           │
+│   └── Ubuntu / Linux / Nginx / CI/CD & GitHub Actions        │
+│                                                              │
+│   AI & MACHINE LEARNING                                      │
+│   ├── scikit-learn (Classification & Regression)             │
+│   ├── Model Evaluation & Prompt Engineering                  │
+│   └── IMLC 2026 Pre-Finalist (Senior Group)                  │
 │                                                              │
 │   DEVELOPMENT TOOLS                                          │
-│   ├── Git / GitHub                                           │
-│   ├── VS Code / Postman                                      │
-│   └── Vercel / Firebase                                      │
+│   ├── Git / GitHub / VS Code / Postman                       │
+│   └── Vercel / CloudShell                                    │
 │                                                              │
 │   STATUS                                                     │
-│   ├── BUILDING   : Full Stack & Cloud Systems                │
-│   ├── AUTOMATING : CI/CD & Deployments                       │
-│   └── SHIPPING   : Production Ready Apps                     │
+│   ├── BUILDING   : Household Expense Tracker (FYP)           │
+│   ├── LABS       : DigiSkills CLC403 & PSEB Cloud Bootcamp   │
+│   └── SHIPPING   : Full-Stack & Cloud-Ready Apps             │
 │                                                              │
 ╰──────────────────────────────────────────────────────────────╯
 
@@ -91,20 +104,27 @@
 
 ---
 
-##  ABOUT ME
+## ABOUT ME
 
-Hi, I'm **Asim Mudasar**, a **Full Stack**, **DevOps**, and **Cloud Engineer** focused on building modern, responsive web applications and automated cloud infrastructure.
+Hi, I'm **Asim Mudasar**, a **Software, DevOps, and Cloud Engineer**, a **Microsoft Learn Student Ambassador**, and a **BS Computer Science** student at **Government College University, Faisalabad**. I focus on building end-to-end web and mobile applications while automating cloud infrastructure with clean, reliable engineering practices.
 
-I enjoy turning ideas into scalable, production-ready products using the **MERN Stack**, **Docker**, and **AWS Cloud**, continuously improving my engineering skills through real-world projects.
+I enjoy turning ideas into scalable, production-ready products across the **MERN Stack**, **Google Cloud Platform**, **AWS**, and **Microsoft Azure**, backed by hands-on coursework, real-world builds, and technical competitions.
 
--  Building full-stack web applications and robust system architectures
--  Working with React.js, Next.js, and modern frontend technologies
--  Developing secure backend APIs with Node.js & Express.js
--  Managing NoSQL and relational databases (MongoDB & MySQL)
--  Automating deployments using Docker, CI/CD pipelines, and GitHub Actions
--  Configuring cloud environments and infrastructure with AWS
--  Continuously learning modern software development and cloud technologies
--  Interested in scalable, highly available, and user-centric applications
+- **Full-Stack & Mobile Engineering:** Building responsive web apps and mobile solutions using React.js, Next.js, TypeScript, JavaScript (ES6+), Tailwind CSS, Bootstrap, Recharts, Framer Motion, and React Native (Expo) with AsyncStorage.
+  
+- **Backend & Databases:** Developing RESTful APIs, microservices, and C# (.NET) services with Node.js & Express.js, JWT authentication, bcryptjs, Nodemailer, and CORS—paired with MongoDB, MySQL, and Firebase.
+
+  
+- **Multi-Cloud Architecture:** Working with GCP (Compute Engine, VPC, subnets, Cloud NAT, firewall rules, IAM, Cloud Storage, Load Balancing, autoscaling, GKE, Cloud Build, Artifact Registry), AWS (EC2, Application Load Balancers), and Azure management workflows (Microsoft Applied Skills).
+
+  
+- **DevOps & Automation:** Containerizing workloads with Docker, provisioning infrastructure with Terraform, managing Ubuntu/Linux & Nginx servers, and shipping via Git/GitHub and Vercel.
+
+  
+- **Applied AI & Problem Solving:** Implementing supervised learning workflows with scikit-learn, model evaluation, and prompt engineering—including qualifying as an **IMLC 2026 Pre-Finalist (Senior Group)**.
+
+  
+- **Active Projects & Training:** Developing the **Household Expense Tracker** (FYP), alongside full-stack builds like **Royal Finance Bank**, while advancing through the **DigiSkills.pk 3.0 Cloud Computing (Batch-05 / CLC403)** track and **PSEB Cloud Infrastructure Bootcamp**.
 
 ---
 
